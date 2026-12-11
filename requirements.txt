@@ -1,0 +1,9 @@
+# Versions used on the MI210 (ROCm 7.1) workstation
+torch==2.13.0        # ROCm build (2.13.0+rocm7.1)
+transformers==5.23.0
+peft==0.21.3
+safetensors==0.8.0
+numpy==2.5.4
+pandas==3.1.1
+pyarrow==26.0.1
+scikit-learn==1.9.1

@@ -1,0 +1,10 @@
+*.safetensors
+*.pt
+*.bin
+*.ckpt
+*.csv
+*.parquet
+checkpoints/
+outputs/
+__pycache__/
+.venv/
